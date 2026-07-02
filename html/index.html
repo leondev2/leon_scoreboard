@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <div class="glass-container" id="scoreboard-container">
+            
+            
+            <div class="corner top-left"></div>
+            <div class="corner top-right"></div>
+            <div class="corner bottom-left"></div>
+            <div class="corner bottom-right"></div>
+
+            <div class="profile-section">
+                <img id="player-avatar" src="https://cdn.discordapp.com/embed/avatars/0.png" alt="Avatar">
+                <div class="profile-info">
+                    <p class="p-title">YOUR SERVER NAME</p>
+                    <h1 id="player-name">Name</h1>
+                    <div class="id-badge">ID: <span id="player-id">0</span></div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <p>PLAYERS</p>
+                    <h2 id="player-count">0/0</h2>
+                </div>
+                <div class="stat-box">
+                    <p>REWARD 35K</p>
+                    <h2 id="activity-reward" class="green-text">01:30:00</h2>
+                </div>
+            </div>
+
+            <div class="job-container">
+                <p>JOB</p>
+                <h3 id="player-job">Unemployed</h3>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="section-title">STAFF</div>
+            <div class="staff-list" id="staff-list">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
